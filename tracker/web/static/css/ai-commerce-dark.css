@@ -1,0 +1,206 @@
+/* ==========================================================================
+   AI Commerce Ad Spy — Obsidian Dark-Mode Foreplay Theme
+   Built by AI Commerce Community (https://ai-commerce-community.up.railway.app)
+   ========================================================================== */
+
+:root {
+  --paper: #0b0d12;
+  --paper-2: #11151e;
+  --card: #141923;
+  --ink: #f3f5f8;
+  --ink-soft: #c5ccd8;
+  --muted: #8490a3;
+  --hair: rgba(255, 255, 255, 0.08);
+  --hair-2: rgba(255, 255, 255, 0.14);
+  --accent: #10b981;
+  --accent-deep: #059669;
+  --danger-fg: #fca5a5;
+  --danger-bg: rgba(239, 68, 68, 0.14);
+  --danger-border: rgba(239, 68, 68, 0.35);
+
+  /* Winner tier pills (dark mode high-contrast) */
+  --t-new-bg: rgba(148, 163, 184, 0.16);
+  --t-new-fg: #cbd5e1;
+  --t-test-bg: rgba(59, 130, 246, 0.18);
+  --t-test-fg: #93c5fd;
+  --t-win-bg: rgba(16, 185, 129, 0.18);
+  --t-win-fg: #6ee7b7;
+  --t-gold-bg: rgba(245, 158, 11, 0.2);
+  --t-gold-fg: #fcd34d;
+  --t-ever-bg: rgba(52, 211, 153, 0.22);
+  --t-ever-fg: #34d399;
+
+  --font-display: 'Hanken Grotesk', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --r: 14px;
+  --r-sm: 10px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 14px 34px -18px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 6px 18px rgba(0, 0, 0, 0.45), 0 24px 50px -20px rgba(0, 0, 0, 0.85);
+}
+
+body {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(900px 500px at 14% -8%, rgba(16, 185, 129, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 88% -10%, rgba(59, 130, 246, 0.12), transparent 60%);
+  color: var(--ink);
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+/* Masthead */
+.masthead {
+  background: rgba(11, 13, 18, 0.82);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid var(--hair);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  white-space: nowrap;
+  margin-right: 10px;
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 99px;
+  background: linear-gradient(135deg, #10b981, #3b82f6);
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.75);
+}
+
+.brand-pill {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.nav a {
+  color: var(--muted);
+}
+
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink);
+}
+
+.nav a.on {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.search {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--hair-2);
+}
+
+.search:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+}
+
+.cta-community {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #10b981, #2563eb);
+  box-shadow: 0 8px 20px -8px rgba(16, 185, 129, 0.65);
+  white-space: nowrap;
+  transition: transform 0.12s ease, opacity 0.15s ease;
+}
+
+.cta-community:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+/* Cards, surfaces & inputs */
+.card, .panel, .box, .modal, .drawer, .ad-card {
+  background: var(--card);
+  border-color: var(--hair);
+}
+
+.sect {
+  border-bottom-color: var(--hair-2);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #ffffff;
+  box-shadow: 0 10px 24px -12px rgba(16, 185, 129, 0.75);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.btn-ghost {
+  border-color: var(--hair-2);
+  color: var(--ink-soft);
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink);
+}
+
+input, select, textarea {
+  background: var(--paper-2);
+  color: var(--ink);
+  border-color: var(--hair-2);
+}
+
+.field input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+/* Login split screen */
+.login-aside {
+  background: #07090d;
+  border-right: 1px solid var(--hair);
+}
+
+.login-aside:before {
+  background:
+    radial-gradient(620px 420px at 16% 8%, rgba(16, 185, 129, 0.28), transparent 60%),
+    radial-gradient(760px 560px at 90% 94%, rgba(59, 130, 246, 0.28), transparent 62%);
+}
+
+.login-lead h1 em {
+  color: #34d399;
+}
+
+/* Footer */
+.appfoot {
+  border-top: 1px solid var(--hair);
+  color: var(--muted);
+}
+
+.appfoot .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
