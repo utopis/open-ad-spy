@@ -40,6 +40,17 @@ Then open **`http://localhost:8765`** in your browser and follow the 60-second s
 
 ---
 
+## Optional · 1-Click Chrome Extension (Included!)
+
+Track any brand straight from **Meta Ad Library** without copy-pasting Page IDs:
+
+1. Open Chrome and go to **`chrome://extensions`**
+2. Toggle **Developer mode** ON (top right)
+3. Click **Load unpacked** and select the **`chrome-extension/`** folder inside this repo
+4. Visit any brand on Meta Ad Library (`facebook.com/ads/library/...`) and click the floating **"Track in Open Ad Spy"** button — it auto-detects the Page ID and pre-fills your local Open Ad Spy instance!
+
+---
+
 ## Want to Turn Those Winning Ads Into 100+ New AI Ads a Week?
 
 Finding winning ads should be free. **Rebuilding them at scale with AI** is what we do inside the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)**:

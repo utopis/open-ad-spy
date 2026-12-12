@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Open Ad Spy — 1-Click Meta Ad Library Tracker",
+  "version": "1.0.0",
+  "description": "1-click save & track competitor brands straight from Meta Ad Library into your self-hosted Open Ad Spy instance (by AI Commerce).",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open Ad Spy"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.facebook.com/ads/library/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

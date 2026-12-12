@@ -247,6 +247,28 @@
 </main>
 
 <script>window.__RUN_STATUS__ = {{ run_status_json|safe }};</script>
+<script>
+(function(){
+  var q = new URLSearchParams(window.location.search);
+  var pid = q.get("quick_page_id");
+  var brand = q.get("quick_brand");
+  if (!pid && !brand) return;
+  window.addEventListener("DOMContentLoaded", function(){
+    if (brand) {
+      var nameInput = document.querySelector('input[name="name"]');
+      if (nameInput && !nameInput.value) nameInput.value = brand;
+    }
+    if (pid) {
+      var pidInput = document.querySelector('input[name="page_id"]');
+      if (pidInput) {
+        pidInput.value = pid;
+        pidInput.scrollIntoView({ behavior: "smooth", block: "center" });
+        pidInput.focus();
+      }
+    }
+  });
+})();
+</script>
 <script src="{{ static_url('js/admin.js') }}" defer></script>
 <script src="{{ static_url('js/apify.js') }}" defer></script>
 {% endblock %}
